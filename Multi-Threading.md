@@ -45,7 +45,7 @@ There are three ways to create a new thread of execution. <br>
 
  ### Example of creation of Thread using Runnable: <br>
 
-   class PrimeRun implements Runnable { <br>
+        class PrimeRun implements Runnable { <br>
          long minPrime; <br>
          PrimeRun(long minPrime) { <br>
              this.minPrime = minPrime; <br>
@@ -66,8 +66,7 @@ There are three ways to create a new thread of execution. <br>
     
 ###     Example of creation of Thread using Callable: <br>
     
-    Here is a simple example of Java Callable task that returns the name of thread executing the task after one second. 
-    We are using Executor framework to execute task and use Java Future to get the result of the submitted tasks. <br>
+Here is a simple example of Java Callable task that returns the name of thread executing the task after one second. We are using Executor framework to execute task and use Java Future to get the result of the submitted tasks. <br>
     
     class PrimeCallable implements Callable { <br>
          long minPrime; <br>
@@ -90,4 +89,4 @@ There are three ways to create a new thread of execution. <br>
         Future<String> future = executor.submit(callable);<br>
         System.out.println(new Date()+ "::"+future.get());<br>
     }<br>
-}<br>
+    }<br>
