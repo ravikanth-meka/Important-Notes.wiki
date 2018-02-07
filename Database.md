@@ -23,3 +23,6 @@ select * from SYS.user_role_privs;
 
 ### To Find previleges assigned to the role
 select * from SYS.DBA_SYS_PRIVS where grantee like 'CITI_RLM_ROLE%';
+
+select * from all_tables ; <br>
+select * from role_tab_privs; <br>
