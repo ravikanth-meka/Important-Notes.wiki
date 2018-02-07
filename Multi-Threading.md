@@ -21,6 +21,7 @@ There are three ways to create a new thread of execution. <br>
 3) The Callable interface is similar to Runnable, in that both are designed for classes whose instances are potentially executed by another thread. A Runnable, however, does not return a result and cannot throw a checked exception. <br>
 
    Callable is part of package - java.util.concurrent <br>
+        
         @FunctionalInterface 
         public interface Callable<V> 
    
@@ -32,64 +33,64 @@ There are three ways to create a new thread of execution. <br>
              this.minPrime = minPrime; 
          } <br>
 
-         public void run() {<br>
-             // compute primes larger than minPrime <br>
-              . . . <br>
-         } <br>
-        } <br>
+         public void run() {
+             // compute primes larger than minPrime 
+              . . . 
+         } 
+        } 
      
-        class MainThread{ <br>
-         public static void main(String[] args) <br>
-         { <br>
-          PrimeThread p = new PrimeThread(143); <br>
-          p.start(); <br>
-         } <br>
-       } <br>
+        class MainThread{ 
+         public static void main(String[] args) 
+         { 
+          PrimeThread p = new PrimeThread(143); 
+          p.start(); 
+         } 
+       } 
 
  ### Example of creation of Thread using Runnable: <br>
 
-        class PrimeRun implements Runnable { <br>
-         long minPrime; <br>
-         PrimeRun(long minPrime) { <br>
-             this.minPrime = minPrime; <br>
-         } <br>
+        class PrimeRun implements Runnable { 
+         long minPrime; 
+         PrimeRun(long minPrime) { 
+             this.minPrime = minPrime; 
+         } 
 
-         public void run() { <br>
-             // compute primes larger than minPrime <br>
-              . . . <br>
-         } <br>
-        }<br>
+         public void run() { 
+             // compute primes larger than minPrime 
+              . . . 
+         } 
+        }
         class MainThread{ <br>
-         public static void main(String[] args) <br>
-         {<br>
-            PrimeRun p = new PrimeRun(143); <br>
-            new Thread(p).start(); <br>
-          } <br>
-         } <br>
+         public static void main(String[] args) 
+         {
+            PrimeRun p = new PrimeRun(143); 
+            new Thread(p).start(); 
+          } 
+         } 
     
-###     Example of creation of Thread using Callable: <br>
+###     Example of creation of Thread using Callable: 
     
 Here is a simple example of Java Callable task that returns the name of thread executing the task after one second. We are using Executor framework to execute task and use Java Future to get the result of the submitted tasks. <br>
     
-    class PrimeCallable implements Callable { <br>
-         long minPrime; <br>
-         PrimeRun(long minPrime) { <br>
-             this.minPrime = minPrime; <br>
-         } <br>
+    class PrimeCallable implements Callable { 
+         long minPrime; 
+         PrimeRun(long minPrime) { 
+             this.minPrime = minPrime; 
+         } 
 
-         @Override<br>
-         public String call() throws Exception { <br>
-              Thread.sleep(1000); <br>
-              //return the thread name executing this callable task <br>
-              return Thread.currentThread().getName(); <br>
-         } <br>
-     }  <br>
+         @Override
+         public String call() throws Exception { 
+              Thread.sleep(1000); 
+              //return the thread name executing this callable task
+              return Thread.currentThread().getName(); 
+         } 
+     }  
     
-    public class MyCallable  { <br>
-    public static void main(String args[]){ <br>
-        ExecutorService executor = Executors.newFixedThreadPool(10);<br>
-        Callable<String> callable = new MyCallable();<br>
-        Future<String> future = executor.submit(callable);<br>
-        System.out.println(new Date()+ "::"+future.get());<br>
-    }<br>
-    }<br>
+    public class MyCallable  {
+    public static void main(String args[]){ 
+        ExecutorService executor = Executors.newFixedThreadPool(10);
+        Callable<String> callable = new MyCallable();
+        Future<String> future = executor.submit(callable);
+        System.out.println(new Date()+ "::"+future.get());
+    }
+    }
