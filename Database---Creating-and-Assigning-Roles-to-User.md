@@ -151,5 +151,5 @@ GRANT <Role_Name> TO <User_Name>; <br>
 #<br>
 SELECT * FROM dba_sys_privs WHERE grantee = '<User_Name>'; <br>
 SELECT * FROM dba_role_privs WHERE grantee = '<User_Name>'; <br>
-# <br>
+#<br>
 SPOOL OFF <br>
