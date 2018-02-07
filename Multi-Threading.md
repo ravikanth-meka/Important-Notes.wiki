@@ -23,7 +23,7 @@ There are three ways to create a new thread of execution. <br>
 
 1) Example of creation of Thread: <br>
 
-class PrimeThread extends Thread { <br>
+public class PrimeThread extends Thread { <br>
          long minPrime; <br>
          PrimeThread(long minPrime) { <br>
              this.minPrime = minPrime; <br>
