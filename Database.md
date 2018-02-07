@@ -1,4 +1,4 @@
-# To find Table/DB Size
+### To find Table/DB Size
 
 select * from all_tables;
 
@@ -17,3 +17,9 @@ select a.tablespace_name,
 100*(select sum(c.bytes) from dba_free_space c where a.tablespace_name=c.tablespace_name)/(select sum(b.bytes) from **dba_data_files** b <br>
  where a.tablespace_name=b.tablespace_name) as PERC_FREE
 from **dba_tablespaces** a where tablespace_name='RCAST_GSST_P';
+
+### To Find roles assigned to the user
+select * from SYS.user_role_privs;
+
+### To Find previleges assigned to the role
+select * from SYS.DBA_SYS_PRIVS where grantee like 'CITI_RLM_ROLE%';
