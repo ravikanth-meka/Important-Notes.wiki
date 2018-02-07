@@ -6,27 +6,30 @@
 There are three ways to create a new thread of execution. <br>
 1) One is to declare a class to be a subclass of Thread. This subclass should override the run method of class Thread. 
    An instance of the subclass can then be allocated and started.<br>
-   Thread is in package - java.lang<br>
-   public class Thread extends Object implements Runnable<br>
+        
+       Thread is in package - java.lang<br>
+       public class Thread extends Object implements Runnable<br>
    
 2) The other way to create a thread is to declare a class that implements the Runnable interface. <br>
    That class then implements the run method. An instance of the class can then be allocated, passed as an argument when creating Thread, and started. <br>
+  
    Runnable is in package - java.lang <br>
-   @FunctionalInterface <br>
-   public interface Runnable <br>
+      
+        @FunctionalInterface 
+        public interface Runnable 
 
 3) The Callable interface is similar to Runnable, in that both are designed for classes whose instances are potentially executed by another thread. A Runnable, however, does not return a result and cannot throw a checked exception. <br>
 
    Callable is part of package - java.util.concurrent <br>
-   @FunctionalInterface <br>
-   public interface Callable<V> <br>
+        @FunctionalInterface 
+        public interface Callable<V> 
    
-    ### Example of creation of Thread: <br>
+    ### Example of creation of Thread: 
 
-        class PrimeThread extends Thread { <br>
-         long minPrime; <br>
-         PrimeThread(long minPrime) { <br>
-             this.minPrime = minPrime; <br>
+        class PrimeThread extends Thread { 
+         long minPrime; 
+         PrimeThread(long minPrime) { 
+             this.minPrime = minPrime; 
          } <br>
 
          public void run() {<br>
