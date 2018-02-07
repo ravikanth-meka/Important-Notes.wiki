@@ -1,4 +1,3 @@
-### Basics:
 ### Thread 
  A thread is a thread of execution in a program. <br>
  JVM allows an application to have multiple threads of execution running concurrently.<br>
