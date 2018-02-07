@@ -16,14 +16,14 @@ There are three ways to create a new thread of execution. <br>
    public interface Runnable <br>
 
 3) The Callable interface is similar to Runnable, in that both are designed for classes whose instances are potentially executed by another thread. A Runnable, however, does not return a result and cannot throw a checked exception. <br>
+
    Callable is part of package - java.util.concurrent <br>
    @FunctionalInterface <br>
    public interface Callable<V> <br>
    
-
 1) Example of creation of Thread: <br>
 
-public class PrimeThread extends Thread { <br>
+        class PrimeThread extends Thread { <br>
          long minPrime; <br>
          PrimeThread(long minPrime) { <br>
              this.minPrime = minPrime; <br>
@@ -33,19 +33,19 @@ public class PrimeThread extends Thread { <br>
              // compute primes larger than minPrime <br>
               . . . <br>
          } <br>
-     } <br>
+        } <br>
      
-    class MainThread{ <br>
-      public static void main(String[] args) <br>
-      { <br>
+        class MainThread{ <br>
+         public static void main(String[] args) <br>
+         { <br>
           PrimeThread p = new PrimeThread(143); <br>
           p.start(); <br>
-      } <br>
-    } <br>
+         } <br>
+       } <br>
 
 2) Example of creation of Thread using Runnable: <br>
 
-  class PrimeRun implements Runnable { <br>
+   class PrimeRun implements Runnable { <br>
          long minPrime; <br>
          PrimeRun(long minPrime) { <br>
              this.minPrime = minPrime; <br>
@@ -55,15 +55,14 @@ public class PrimeThread extends Thread { <br>
              // compute primes larger than minPrime <br>
               . . . <br>
          } <br>
-     }<br>
-
-      class MainThread{ <br>
-      public static void main(String[] args) <br>
-      {<br>
-         PrimeRun p = new PrimeRun(143); <br>
-         new Thread(p).start(); <br>
-      } <br>
-    } <br>
+        }<br>
+        class MainThread{ <br>
+         public static void main(String[] args) <br>
+         {<br>
+            PrimeRun p = new PrimeRun(143); <br>
+            new Thread(p).start(); <br>
+          } <br>
+         } <br>
     
     3) Example of creation of Thread using Callable: <br>
     
