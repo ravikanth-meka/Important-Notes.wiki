@@ -1,10 +1,10 @@
 ### To get rid of ^M characters in shell scripts, and properties files. 
 
-Run the following commands in linux
+Run the following commands in linux <br>
 
-To verify ^M characters in linux script.
-cat –vte <filename>
-cat –vte prod.crmr_environment.env
+To verify ^M characters in linux script. <br>
+cat –vte <filename> <br>
+cat –vte prod.crmr_environment.env <br>
 
-If ^M characters exist, run sed command as below.
-sed -i 's/\r$//' prod.crmr_environment.env
+If ^M characters exist, run sed command as below. <br>
+sed -i 's/\r$//' prod.crmr_environment.env <br>
