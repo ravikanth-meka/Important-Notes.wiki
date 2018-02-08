@@ -3,7 +3,7 @@
 Run the following commands in linux <br>
 
 To verify ^M characters in linux script. <br>
-cat –vte <filename> <br>
+cat –vte \<filename\> <br>
 cat –vte prod.crmr_environment.env <br>
 
 If ^M characters exist, run sed command as below. <br>
