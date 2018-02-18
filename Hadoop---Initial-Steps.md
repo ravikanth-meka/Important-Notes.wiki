@@ -10,3 +10,6 @@ _sudo apt-get update_
 
 Next, install Java. Specifically, this command will install the Java Runtime Environment (JRE). <br>
 _sudo apt-get install default-jre_
+
+
+### Install Hadoop
