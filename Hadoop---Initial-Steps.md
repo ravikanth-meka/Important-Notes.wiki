@@ -3,6 +3,10 @@ Check ubuntu version - https://www.howtogeek.com/198615/how-to-check-if-your-lin
 
 Verify if it is 64bit, then continue installing Java.
 
+### If setting multiple nodes:<br>
+Make sure to have different ip addresses <br>
+https://github.com/ravikanth-meka/Important-Notes/wiki/Ubuntu---Basics
+
 ### Install Java 
 
 Follow the steps below <br>
