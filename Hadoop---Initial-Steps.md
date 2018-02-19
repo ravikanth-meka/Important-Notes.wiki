@@ -1,4 +1,8 @@
-In Ubuntu
+### In Ubuntu<br>
+Check ubuntu version - https://www.howtogeek.com/198615/how-to-check-if-your-linux-system-is-32-bit-or-64-bit/
+
+Verify if it is 64bit, then continue installing Java.
+
 ### Install Java 
 
 Follow the steps below <br>
