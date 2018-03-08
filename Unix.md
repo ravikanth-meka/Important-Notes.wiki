@@ -8,3 +8,10 @@ cat –vte prod.crmr_environment.env <br>
 
 If ^M characters exist, run sed command as below. <br>
 sed -i 's/\r$//' prod.crmr_environment.env <br>
+
+
+
+### To sftp the file to different box
+Make sure public keys are installed in destination server  <br>
+Following command to be executed.<br>
+scp -rC {sourceDirectory}/{File to be transferred} {Destination Fid user Name}@{Destination server}:{Destination directory "/ at the end"}
