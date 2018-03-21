@@ -21,3 +21,7 @@ The ng serve command builds the app, starts the development server, watches the 
 
 The --open flag opens a browser to http://localhost:4200/.
 You should see the app running in your browser.
+
+
+## Sample and starter application can be referred from following location
+https://github.com/gdi2290/angular-starter
