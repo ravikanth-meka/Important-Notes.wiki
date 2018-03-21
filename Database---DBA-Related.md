@@ -2,7 +2,7 @@
 
 select * from all_tables;
 
-select  owner, table_name, num_rows, round((num_rows*avg_row_len)/(1024*1024)) MB 
+select  owner, table_name, num_rows, round((num_rows * avg_row_len)/(1024 * 1024)) MB 
 from **all_tables** <br>
 where owner not like 'SYS%'  -- Exclude system tables.<br>
 and num_rows > 0  -- Ignore empty Tables.<br>
