@@ -19,4 +19,4 @@ scp -rC {sourceDirectory}/{File to be transferred} {Destination Fid user Name}@{
 
 ### To expose filesystem from unix server 
 Have python installed in server. Run following command <br>
-python -m SimpleHTTPServer 8089
+python -m SimpleHTTPServer 8089 &
