@@ -15,3 +15,8 @@ sed -i 's/\r$//' prod.crmr_environment.env <br>
 Make sure public keys are installed in destination server  <br>
 Following command to be executed.<br>
 scp -rC {sourceDirectory}/{File to be transferred} {Destination Fid user Name}@{Destination server}:{Destination directory "/ at the end"}
+
+
+### To expose filesystem from unix server 
+Have python installed in server. Run following command <br>
+python -m SimpleHTTPServer 8089
