@@ -7,5 +7,13 @@
 https://makandracards.com/makandra/2521-git-how-to-create-and-apply-patches <br>
 git format-patch HEAD~~ 
 
+### To update last commit
+- git status <br>
+verify if new changes are indexed <br>
+if indexed, then those changes will be committed using following commands
 
+- git commit --amend --no-edit <br>
+This command is for amendment and without editing the message
 
+- git push origin +feature/\<branch name\> <br>
+This command to force push the changes on to feature/\<branch name\>
