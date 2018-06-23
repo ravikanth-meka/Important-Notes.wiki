@@ -2,6 +2,9 @@
 
 http://databaseanswers.org/data_models/index.htm  <br>
 
+### To install scott and sample databases <br>
+@C:\<oracle_home>\app\oracle\product\10.2.0\server\RDBMS\ADMIN\utlsampl.sql;
+
 ### Explain plan for query
 
 EXPLAIN PLAN FOR select * from dept where deptno = 40;<br>
