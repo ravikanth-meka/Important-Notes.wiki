@@ -32,3 +32,5 @@ To enable swagger UI
 
 To Access Swagger UI: 
 http://localhost:<port number\>/\<restURI\>/swagger-ui.html#!
+
+Eg: http://localhost:8185/idr/swagger-ui.html#!
