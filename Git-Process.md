@@ -7,6 +7,15 @@
 https://makandracards.com/makandra/2521-git-how-to-create-and-apply-patches <br>
 git format-patch HEAD~~ 
 
+### If you want to get the difference between two branches, say master and branch-name, use the following command: <br>
+git diff master..branch-name
+
+### If you want that same diff in a patch, because patches are handy, just add the output redirect: <br>
+git diff master..branch-name > branch-name.patch
+
+### If you need to import that patch into something like Crucible then you'll need to get rid of the a and b prefixes that git adds: <br>
+git diff --no-prefix master..branch-name > branch-name.patch
+
 ### To update last commit
 - git status <br>
 verify if new changes are indexed <br>
