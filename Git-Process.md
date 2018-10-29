@@ -16,6 +16,10 @@ git diff master..branch-name > branch-name.patch
 ### If you need to import that patch into something like Crucible then you'll need to get rid of the a and b prefixes that git adds: <br>
 git diff --no-prefix master..branch-name > branch-name.patch
 
+### Create patch from previous commits
+git format-patch -x --stdout > patch-ddmmyyy.patch
+x -> number of commits
+
 ### To update last commit
 - git status <br>
 verify if new changes are indexed <br>
