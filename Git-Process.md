@@ -30,3 +30,14 @@ This command is for amendment and without editing the message
 
 - git push origin +feature/\<branch name\> <br>
 This command to force push the changes on to feature/\<branch name\>
+
+
+### update branch to include latest release
+
+1) be in branch in local and do Team->Fetch from upstream  ( do hard reset for branch if local branch is out of synch with remote branch) <br>
+2) Rebase branch to remote tracking-> select latest release<br>
+3) git bash -> do git status<br>
+4) should not see any differences in status, other than difference commit information.<br>
+5) hard push to branch <br>
+	git push origin +{branch name} <br>
+	e.g.) git push origin +feature/C161233-6675<br>
