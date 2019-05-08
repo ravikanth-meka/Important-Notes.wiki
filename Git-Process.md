@@ -36,8 +36,27 @@ This command to force push the changes on to feature/\<branch name\>
 
 1) be in branch in local and do Team->Fetch from upstream  ( do hard reset for branch if local branch is out of synch with remote branch) <br>
 2) Rebase branch to remote tracking-> select latest release<br>
+   2.1) If there are any conflicts, resolve conflicts<br>
+   2.2) continue with rebase, <br>
+          git rebase --continue<br>
 3) git bash -> do git status<br>
 4) should not see any differences in status, other than difference commit information.<br>
 5) hard push to branch <br>
 	git push origin +{branch name} <br>
 	e.g.) git push origin +feature/C161233-6675<br>
+
+### commit feature branch to develop/master<br>
+Be in develop/master branch, run the merge command with feature branch to merge to develop/master<br>
+git merge {branch name} <br>
+e.g.)git merge feature/C161233-6675
+
+
+
+### Delete latest commit from remote
+
+Be in feature branch, remove the last commit, and then force push the changes<br>
+$ git reset --hard HEAD~1
+
+$ git push origin +{branch name}
+
+
