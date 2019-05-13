@@ -3,6 +3,11 @@
 http://databaseanswers.org/data_models/index.htm  <br>
 
 ### To install scott and sample databases <br>
+alter session set "_ORACLE_SCRIPT"=true;
+
+commit;
+@?/C:/<oracle_home>/virtual/product/12.2.0/dbhome_1/rdbms/admin/utlsampl.sql;
+
 @C:\<oracle_home>\app\oracle\product\10.2.0\server\RDBMS\ADMIN\utlsampl.sql;
 
 ### Explain plan for query
