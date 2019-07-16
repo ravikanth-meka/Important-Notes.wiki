@@ -99,5 +99,6 @@ extract file from zip file without extracting complete file. <br>
 tar -xjf 20181011.tar.bz2 20181011/B7F2/vcs.B7F2_S2AUSBD1_20181011.fs.0  /tmp/tm54208/
 
 
-
+Fetch specific column in psv from each row <br>
+awk -F"|" '{print $76}' test.psv | awk 'NF > 0' >> test_column.csv
 
